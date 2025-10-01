@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "883566042001",
+    "project_id": "irlanda-myactivity-01",
+    "storage_bucket": "irlanda-myactivity-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883566042001:android:38947f7956232604c31830",
+        "android_client_info": {
+          "package_name": "com.example.my_activity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvnHuIafMN4_xDJtSaNjgnhe1AtEBaV3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
